@@ -1,6 +1,25 @@
-# P300 Experiment Application
+<h1 align="center">P300 Experiment Application</h1>
 
-Visual oddball P300 experiment with LSL marker streaming to LabRecorder.
+<p align="center">Visual oddball P300 experiment with LSL marker streaming to LabRecorder</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Lab_Streaming_Layer-334155?style=flat-square" alt="Lab Streaming Layer">
+  <img src="https://img.shields.io/badge/OpenBCI-1d4ed8?style=flat-square" alt="OpenBCI">
+  <img src="https://img.shields.io/badge/EEG-7c3aed?style=flat-square" alt="EEG">
+</p>
+
+<p align="center"><a href="#setup">Setup</a> · <a href="#lsl--labrecorder-workflow">Recording workflow</a> · <a href="#marker-codes">Marker codes</a> · <a href="#output-files">Outputs</a></p>
+
+## How it fits together
+
+```mermaid
+flowchart LR
+  A[P300 app] -->|P300Markers| L[LabRecorder]
+  O[OpenBCI GUI] -->|EEG stream| L
+  L --> X[.xdf file<br/>time-aligned]
+  A --> F[trials.csv<br/>events.json<br/>metadata.json]
+```
 
 ---
 
