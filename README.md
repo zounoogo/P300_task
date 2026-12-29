@@ -1,6 +1,6 @@
 <h1 align="center">P300 Experiment Application</h1>
 
-<p align="center">Visual oddball P300 experiment with LSL marker streaming to LabRecorder</p>
+<p align="center">Visual oddball P300 experiment with LSL marker streaming to LabRecoder</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
@@ -80,7 +80,7 @@ All saved to `~/P300_data/sub-<ID>_ses-<TIMESTAMP>/`
 
 | File | Content |
 |------|---------|
-| `trials.csv` | One row per trial — onset, RT, accuracy |
+| `trials.csv` | One row per trial: onset, RT, accuracy |
 | `events.json` | Chronological LSL event log |
 | `metadata.json` | Full config snapshot + session summary |
 
@@ -95,5 +95,5 @@ All saved to `~/P300_data/sub-<ID>_ses-<TIMESTAMP>/`
 | Target probability | 20% |
 | Stimulus duration | 120 ms |
 | Fixation duration | 500 ms |
-| ITI | 900–1200 ms jittered |
+| ITI | 900 to 1200 ms jittered |
 | Practice trials | 30 |
